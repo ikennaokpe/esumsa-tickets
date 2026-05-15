@@ -1,0 +1,55 @@
+.nav {
+  background: var(--navy);
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  border-bottom: 1px solid var(--gold-muted);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.brand {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--gold-light);
+  letter-spacing: 0.02em;
+}
+
+.brand span {
+  color: rgba(255,255,255,0.4);
+  font-weight: 300;
+  font-size: 14px;
+  margin-left: 8px;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+}
+
+.tab {
+  padding: 6px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.18s;
+  color: rgba(255,255,255,0.5);
+  background: transparent;
+  letter-spacing: 0.02em;
+}
+
+.tab:hover {
+  background: rgba(255,255,255,0.08);
+  color: white;
+}
+
+.tab.active {
+  background: var(--gold);
+  color: var(--navy);
+}
