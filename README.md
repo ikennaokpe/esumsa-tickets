@@ -1,4 +1,4 @@
-# ESUMSA Dinner & Awards Night — Ticket System
+# ESUMSA Dinner & Awards Night — Ticket System.
 
 A full-stack ticket registration and entry scanning system built with Next.js, Google Sheets, and Resend.
 
